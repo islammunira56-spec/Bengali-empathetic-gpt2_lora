@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+peft
+accelerate
+bitsandbytes
+sentencepiece
+evaluate
+sacrebleu
+rouge-score
+pandas
+numpy
+scikit-learn
